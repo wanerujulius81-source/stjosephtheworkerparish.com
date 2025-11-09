@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donate - St. Joseph Parish</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">St. Joseph Parish</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="events.html">Events</a>
+    <a href="donate.html">Donate</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="donate">
+    <h1>Support Our Parish</h1>
+    <form id="donation-form">
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="number" placeholder="Amount (USD)" required>
+      <select required>
+        <option value="">Donation Purpose</option>
+        <option value="tithes">Tithes</option>
+        <option value="charity">Charity</option>
+        <option value="building">Building Fund</option>
+      </select>
+      <button type="submit">Donate</button>
+    </form>
+    <p id="thankyou-msg"></p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 St. Joseph the Worker Parish</p>
+</footer>
+
+<script>
+const form = document.getElementById('donation-form');
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  document.getElementById('thankyou-msg').innerText = "Thank you for your generous donation!";
+  form.reset();
+});
+</script>
+
+</body>
+</html>
